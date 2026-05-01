@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fix double scrollbar: #root is the single scroll container */
+html, body {
+  overflow: hidden;
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-900 text-slate-100 antialiased;
+}
+
+#root {
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+input,
+textarea,
+select {
+  color: #0f172a; /* dark text inside fields */
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9ca3af; /* softer gray placeholder */
+}
+
+
